@@ -23,6 +23,11 @@ module TRMNL
       end
 
       namespace :schemas do
+        namespace :firmware do
+          register :many, Schemas::Firmware::Many
+          register :sole, Schemas::Firmware::Sole
+        end
+
         register :category, Schemas::Category
         register :current_screen, Schemas::CurrentScreen
         register :display, Schemas::Display
