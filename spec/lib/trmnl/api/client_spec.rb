@@ -87,16 +87,21 @@ RSpec.describe TRMNL::API::Client do
     end
   end
 
-  describe "#firmware_latest" do
+  describe "#firmware" do
     let :endpoints do
-      {firmware_latest: class_double(TRMNL::API::Endpoints::Latest, new: instance)}
+      {firmware: class_double(TRMNL::API::Endpoints::Firmware, new: instance)}
     end
 
-    let(:instance) { instance_spy TRMNL::API::Endpoints::Latest }
+    let(:instance) { instance_spy TRMNL::API::Endpoints::Firmware }
 
-    it "messages endpoint" do
-      client.firmware_latest
+    it "messages endpoint (without model)" do
+      client.firmware
       expect(instance).to have_received(:call)
+    end
+
+    it "messages endpoint (with model)" do
+      client.firmware "v2"
+      expect(instance).to have_received(:call).with("v2")
     end
   end
 

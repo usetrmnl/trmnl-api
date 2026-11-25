@@ -11,7 +11,7 @@ module TRMNL
         current_screen: Endpoints::CurrentScreen,
         display: Endpoints::Display,
         firmware_flashes: Endpoints::Flash,
-        firmware_latest: Endpoints::Latest,
+        firmware: Endpoints::Firmware,
         ip_addresses: Endpoints::IPAddress,
         log: Endpoints::Log,
         models: Endpoints::Model,
@@ -43,7 +43,7 @@ module TRMNL
 
       def firmware_flashes = endpoints.fetch(__method__).call
 
-      def firmware_latest(...) = endpoints.fetch(__method__).call(...)
+      def firmware(*) = endpoints.fetch(__method__).call(*)
 
       def ip_addresses = endpoints.fetch(__method__).call
 
