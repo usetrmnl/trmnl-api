@@ -74,19 +74,6 @@ RSpec.describe TRMNL::API::Client do
     end
   end
 
-  describe "#firmware_flashes" do
-    let :endpoints do
-      {firmware_flashes: class_double(TRMNL::API::Endpoints::Flash, new: instance)}
-    end
-
-    let(:instance) { instance_spy TRMNL::API::Endpoints::Flash }
-
-    it "messages endpoint" do
-      client.firmware_flashes
-      expect(instance).to have_received(:call)
-    end
-  end
-
   describe "#firmware" do
     let :endpoints do
       {firmware: class_double(TRMNL::API::Endpoints::Firmware, new: instance)}
@@ -102,6 +89,19 @@ RSpec.describe TRMNL::API::Client do
     it "messages endpoint (with model)" do
       client.firmware "v2"
       expect(instance).to have_received(:call).with("v2")
+    end
+  end
+
+  describe "#flashes" do
+    let :endpoints do
+      {flashes: class_double(TRMNL::API::Endpoints::Flash, new: instance)}
+    end
+
+    let(:instance) { instance_spy TRMNL::API::Endpoints::Flash }
+
+    it "messages endpoint" do
+      client.flashes
+      expect(instance).to have_received(:call)
     end
   end
 
