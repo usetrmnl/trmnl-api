@@ -33,7 +33,6 @@ module TRMNL
         register :display, Schemas::Display
         register :flash, Schemas::Flash
         register :ip_address, Schemas::IPAddress
-        register :latest, Schemas::Latest
         register :model, Schemas::Model
         register :palette, Schemas::Palette
         register :recipe, Schemas::Recipe
@@ -46,7 +45,6 @@ module TRMNL
         register :firmware, Models::Firmware
         register :flash, Models::Flash
         register :ip_address, Models::IPAddress
-        register :latest, Models::Latest
         register :model, Models::Model
         register :palette, Models::Palette
         register :recipe, Models::Recipe
