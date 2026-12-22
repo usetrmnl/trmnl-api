@@ -17,7 +17,8 @@ module TRMNL
         :temperature_profile,
         :touchbar_mode,
         :action,
-        :playlist_image_names
+        :playlist_image_names,
+        :verbose_logging
       ) do
         def self.for(attributes) = new(**attributes)
 
@@ -33,7 +34,8 @@ module TRMNL
                        temperature_profile: "default",
                        touchbar_mode: "tap",
                        action: nil,
-                       playlist_image_names: nil
+                       playlist_image_names: nil,
+                       verbose_logging: "info"
           super
         end
 

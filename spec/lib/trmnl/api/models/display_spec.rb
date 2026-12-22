@@ -20,7 +20,8 @@ RSpec.describe TRMNL::API::Models::Display do
         temperature_profile: "default",
         touchbar_mode: "tap",
         action: nil,
-        playlist_image_names: nil
+        playlist_image_names: nil,
+        verbose_logging: "debug"
       }
     end
 
@@ -44,7 +45,8 @@ RSpec.describe TRMNL::API::Models::Display do
         temperature_profile: "default",
         touchbar_mode: "tap",
         action: nil,
-        playlist_image_names: nil
+        playlist_image_names: nil,
+        verbose_logging: "info"
       )
     end
   end
@@ -66,7 +68,8 @@ RSpec.describe TRMNL::API::Models::Display do
         temperature_profile: "default",
         touchbar_mode: "tap",
         action: nil,
-        playlist_image_names: nil
+        playlist_image_names: nil,
+        verbose_logging: "info"
       )
     end
   end
