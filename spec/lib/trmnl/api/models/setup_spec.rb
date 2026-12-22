@@ -30,4 +30,18 @@ RSpec.describe TRMNL::API::Models::Setup do
       )
     end
   end
+
+  describe "#to_json" do
+    it "answers JSON" do
+      payload = JSON model.to_json, symbolize_names: true
+
+      expect(payload).to eq(
+        api_key: nil,
+        friendly_id: nil,
+        image_url: nil,
+        is_paired: false,
+        message: nil
+      )
+    end
+  end
 end
