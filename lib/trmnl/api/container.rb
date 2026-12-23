@@ -8,7 +8,7 @@ module TRMNL
   module API
     # Registers application dependencies.
     module Container
-      extend Containable[register: Containers::Register]
+      extend Containable[register: Containable::Registers::Overrider.with(only: %i[http logger])]
 
       register(:settings, as: :fresh) { TRMNL::API::Configuration::Loader.new.call }
       register(:requester) { API::Requester.new }
