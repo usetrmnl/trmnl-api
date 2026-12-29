@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "dry-types", "~> 1.8"
   spec.add_dependency "http", "~> 6.0"
   spec.add_dependency "infusible", "~> 6.0"
-  spec.add_dependency "inspectable", "~> 1.0"
+  spec.add_dependency "inspectable", "~> 2.0"
   spec.add_dependency "pipeable", "~> 3.0"
   spec.add_dependency "zeitwerk", "~> 2.8"
 
